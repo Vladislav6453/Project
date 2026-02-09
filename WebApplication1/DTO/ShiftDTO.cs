@@ -1,0 +1,19 @@
+using WebApplication1.DB;
+
+namespace WebApplication1.DTO;
+
+public class ShiftDTO
+{
+    public int Id { get; set; }
+
+    public int EmployeeId { get; set; }
+    
+    public EmployeeDTO Employee { get; set; }
+
+    public DateTime StartDateTime { get; set; }
+
+    public DateTime EndDateTime { get; set; }
+
+    public string Description { get; set; } = null!;
+    
+}
